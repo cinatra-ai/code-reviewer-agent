@@ -15,6 +15,7 @@
     "roles": [
       "agent-code-reviewer"
     ],
+    "newAgentReview": { "lane": "code-reviewer" },
     "consumes": [],
     "packageType": "agent",
     "manifestVersion": 1,
